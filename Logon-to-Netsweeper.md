@@ -4,4 +4,4 @@ browse to: https://wavenetcloud.netsweeper.com/webadmin/start
 
 If you don't have a logon account contact the helpdesk
 
-https://github.com/adambird79/netsweeper/blob/main/msedge_JHOrkZNGgm.gif
+![Gif](https://github.com/adambird79/netsweeper/blob/main/msedge_JHOrkZNGgm.gif)
