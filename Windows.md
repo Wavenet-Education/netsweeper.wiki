@@ -102,3 +102,15 @@ Before anything we need to grab a copy of the SSL certificate for Netsweeper thi
 ## Manually Installing the WAgent with a MST file
 
 ## Manually Installing the nMonitor client with a MST file
+
+open a command prompt with Administrator privileges, this must be CMD and not Powershell.
+The command we need to run to install the software is (change the TRANSFORMS=… part to match the MST for the school): 
+msiexec /i "nMonitor Client - 11.60.54.1 win64.msi" /qn TRANSFORMS="123-4567 nMonitor transform filemst.mst"
+
+![image](https://github.com/user-attachments/assets/bb755e25-3a1f-4a35-a5d0-ab683feed470)
+
+Once this is installed you will see the below icon in the system tray
+
+![image](https://github.com/user-attachments/assets/dd51d5ad-177d-445d-ab1a-f4dd745c5b08)
+
+
