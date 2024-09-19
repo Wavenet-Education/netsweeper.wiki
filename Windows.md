@@ -51,6 +51,10 @@ Once the groups have been created add the required users to the group, groups ca
 
 ## Deploy SSL Certificate
 
+Before anything we need to grab a copy of the SSL certificate for Netsweeper this can be downloaded from: 
+[wavenet SSL](https://wavenetcloud.netsweeper.com/webadmin/tools/download_proxy_cert.php)
+
+
 ## Deploying the WAgent
 
 ## Deploying the nMonitor client
