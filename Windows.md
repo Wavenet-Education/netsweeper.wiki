@@ -83,6 +83,22 @@ Before anything we need to grab a copy of the SSL certificate for Netsweeper thi
 
 ## Manually Installing the SSL Certificate
 
+Before anything we need to grab a copy of the SSL certificate for Netsweeper this can be downloaded from: 
+[wavenet SSL](https://wavenetcloud.netsweeper.com/webadmin/tools/download_proxy_cert.php)
+
+![image](https://github.com/user-attachments/assets/0293b795-43d1-438e-bc83-02cf126ebd7d)
+
+![image](https://github.com/user-attachments/assets/0d244dc4-aeb3-4658-b1e2-3562c157bdf7)
+
+![image](https://github.com/user-attachments/assets/611c7775-929c-4c2c-9239-fd004b91a63d)
+
+![image](https://github.com/user-attachments/assets/409d3688-fdf4-424a-ba7a-f880094ea6be)
+
+![image](https://github.com/user-attachments/assets/85bf5496-047c-408d-a66d-55ffc26d9227)
+
+![image](https://github.com/user-attachments/assets/edba6d84-aafe-4696-9f42-41c9346b9936)
+
+
 ## Manually Installing the WAgent with a MST file
 
 ## Manually Installing the nMonitor client with a MST file
