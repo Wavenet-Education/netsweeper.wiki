@@ -31,6 +31,21 @@ In the “Attribute Editor" tab scroll down and find the entry “distinguishedN
 
 ![image](https://github.com/user-attachments/assets/e5765246-f27a-4096-a5a4-72787e61bfee)
 
+# Filtering Groups
+
+The filtering groups should be created using the prefix nsw_
+
+To create the filtering groups go to the “Organisational Unit” where you store Active Directory groups or create a new location.
+Right click in the white space on the right and select “New” -> “Group”
+
+![image](https://github.com/user-attachments/assets/d439e18b-9455-4db0-932d-66e9f40df02d)
+
+The Group name should be set here with the prefix nsw_
+So in the example below we have setup the filtering group for staff with the name nsw_staff
+
+![image](https://github.com/user-attachments/assets/e0f39384-8309-45b5-8b2b-8a17566a087a)
+
+Once the groups have been created add the required users to the group, groups can be nested in here but be careful making sure a user doesn’t end up being a member of multiple filtering groups.
 
 # Group Policy
 
