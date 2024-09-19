@@ -77,6 +77,39 @@ Before anything we need to grab a copy of the SSL certificate for Netsweeper thi
 
 ## Deploying the WAgent
 
+In group policy management create a new group policy, setting the name to fit in with the schools group policy naming conventions.
+
+![image](https://github.com/user-attachments/assets/478733dc-7285-47af-9aee-a0edb8f124f6)
+
+In this example we call the group policy “Software Deployment”
+
+![image](https://github.com/user-attachments/assets/407be475-ef73-4c3d-ad7f-3019694f7e67)
+
+Once created location the group policy and right click on this and select “Edit”
+
+![image](https://github.com/user-attachments/assets/f8be5e78-bc2a-438c-8973-baa2c4b8df82)
+
+Once this opens browse to “Computer Configuration” -> “Policies” -> “Software Settings” -> “Software installation” 
+
+![image](https://github.com/user-attachments/assets/266b3085-63e4-47db-9097-9ce9f8dc0b5a)
+
+Right click on the white space and select “New” -> “Package”
+
+![image](https://github.com/user-attachments/assets/bac38281-5c48-408d-957a-13650cc481a0)
+
+Here browse to the UNC path of the share where the software is stored. In the below example we browse to the location [\\DC01\Software](file:///Software) and select the MSI package named “Netsweeper Workstation Agent - 4.40.54.54-windows.msi” and click “Open”
+
+![image](https://github.com/user-attachments/assets/8487694c-1bce-43ce-a723-09f42ae01b0a)
+
+![image](https://github.com/user-attachments/assets/445c2cce-5fa7-4f98-90e0-755070da0801)
+
+![image](https://github.com/user-attachments/assets/5758f847-a6ab-48de-b4b6-75d1e9032716)
+
+![image](https://github.com/user-attachments/assets/a6e6ec9d-02d5-4cfd-890a-92f808d91864)
+
+![image](https://github.com/user-attachments/assets/aee6ec8b-ccf2-43d3-a70d-d72b27ac1bf9)
+
+
 ## Deploying the nMonitor client
 
 # Manual Installation
