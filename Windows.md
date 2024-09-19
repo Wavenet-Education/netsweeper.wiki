@@ -55,6 +55,16 @@ Before anything we need to grab a copy of the SSL certificate for Netsweeper thi
 [wavenet SSL](https://wavenetcloud.netsweeper.com/webadmin/tools/download_proxy_cert.php)
 
 
+![image](https://github.com/user-attachments/assets/f2772aca-057c-4ce0-939c-25ae8c96f479)
+![image](https://github.com/user-attachments/assets/17b4cab2-3411-4a2c-b5a8-a988c8dad37c)
+![image](https://github.com/user-attachments/assets/545ec2f5-ffd7-44a0-a246-94607715149c)
+![image](https://github.com/user-attachments/assets/9c4879e8-b17a-4e3a-ab55-098104e52a6b)
+![image](https://github.com/user-attachments/assets/7a7e6a80-b18e-4fe7-ae20-9f37038a19ab)
+![image](https://github.com/user-attachments/assets/a04fb58d-8d68-4d73-a2d9-46deb23c90f4)
+![image](https://github.com/user-attachments/assets/5d19f890-affd-4b31-8203-e9c8ce9627ad)
+![image](https://github.com/user-attachments/assets/4f1774b1-9b2d-47fb-bc04-5b50894ca940)
+
+
 ## Deploying the WAgent
 
 ## Deploying the nMonitor client
