@@ -1,1 +1,1 @@
-Welcome to the netsweeper wiki!
+* [Netsweeper](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper)
