@@ -28,8 +28,8 @@ change from site to site.
 config system gre-tunnel
 edit "toNetsweeper"
 set interface wan
-set remote-gw 185.222.115.98
-set local-gw 81.138.21.53
+set remote-gw {Netsweeper IP}
+set local-gw {Customer IP}
 next
 end
 
