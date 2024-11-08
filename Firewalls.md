@@ -26,39 +26,23 @@ change from site to site.
 ``` bash
 
 config system gre-tunnel
-
 edit "toNetsweeper"
-
-set interface "<span class="mark">wan</span>"
-
+set interface wan
 set remote-gw 185.222.115.98
-
-set local-gw <span class="mark">81.138.21.53</span>
-
+set local-gw 81.138.21.53
 next
-
 end
 
 config system interface
-
 edit "toNetsweeper"
-
 set vdom "root"
-
-set ip <span class="mark">172.16.0.73 255.255.255.255</span>
-
+set ip 172.16.0.73 255.255.255.255
 set allowaccess ping
-
 set type tunnel
-
-set remote-ip <span class="mark">172.16.0.74 255.255.255.252</span>
-
+set remote-ip 172.16.0.74 255.255.255.252
 set snmp-index 12
-
-set interface "<span class="mark">wan</span>"
-
+set interface wan
 next
-
 end
 
 ```
