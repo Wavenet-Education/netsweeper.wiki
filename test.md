@@ -116,7 +116,7 @@ Administrator”
 First check the “Advanced Features” is enabled under the View menu in
 Active Directory.
 
-<img src="media/media/image1.png"
+<img src="/media/media/image1.png"
 style="width:4.6569in;height:2.75038in"
 alt="A screenshot of a computer Description automatically generated" />
 
