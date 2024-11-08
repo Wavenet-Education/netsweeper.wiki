@@ -5,3 +5,4 @@
 * ## [Firewall](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls)
 * ## [ChromeOS](https://github.com/Wavenet-Education/netsweeper/wiki/ChromeOS)
 * ## [Apple](https://github.com/Wavenet-Education/netsweeper/wiki/Apple-Devices)
+  *  ### [Apple Configuration](https://github.com/Wavenet-Education/netsweeper/wiki/Apple-Devices#apple-configuration)
