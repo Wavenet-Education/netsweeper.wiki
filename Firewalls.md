@@ -23,6 +23,8 @@ This is done via the CLI and cannot be completed via the GUI, the
 details below are a guide and the highlighted items are the items that
 change from site to site.
 
+''' bash
+
 *config system gre-tunnel*
 
 *edit "toNetsweeper"*
@@ -58,6 +60,8 @@ change from site to site.
 *next*
 
 *end*
+
+''' 
 
 ## Staic Route
 
