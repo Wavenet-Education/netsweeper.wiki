@@ -23,7 +23,7 @@ This is done via the CLI and cannot be completed via the GUI, the
 details below are a guide and the highlighted items are the items that
 change from site to site.
 
-''' bash
+``` bash
 
 *config system gre-tunnel*
 
@@ -61,7 +61,7 @@ change from site to site.
 
 *end*
 
-''' 
+```
 
 ## Staic Route
 
