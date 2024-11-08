@@ -351,6 +351,10 @@ This is possibly the best troubleshooting feature we have access to
 where the traffic can be monitored, you will only see the logs for the
 groups / Networks you have permissions for.
 
+# onGuard
+
+to complete
+
 # Setup Flow
 
 The Steps to complete a Netsweeper installation are as follows (Steps 8
@@ -437,10 +441,6 @@ this:
 ![](https://github.com/adambird79/netsweeper/blob/main/media/media/image75.emf)
 
 ![](https://github.com/adambird79/netsweeper/blob/main/media/media/image76.emf)
-
-# onGuard
-
-to complete
 
 # Support
 
