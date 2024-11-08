@@ -21,7 +21,7 @@ The below JSON should be amended and applied.
 
     {
 
-        "Value": "-y josephs_spirit -f 923649 -g nsw_pupil -d 343-2006
+        "Value": "-y netsweeeper_brand -f 923649 -g nsw_pupil -d 123-4567
 -t 987"
 
     },
