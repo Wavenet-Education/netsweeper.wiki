@@ -116,7 +116,7 @@ Administrator”
 First check the “Advanced Features” is enabled under the View menu in
 Active Directory.
 
-<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image1.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/https://github.com/adambird79/netsweeper/blob/main/media/media/image1.png"
 style="width:4.6569in;height:2.75038in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -125,27 +125,27 @@ create this user account with other service accounts.
 
 Right click on the white space in the folder and select “New” -\> “User”
 
-<img src="media/media/image2.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image2.png"
 style="width:3.17717in;height:2.3622in"
 alt="A screenshot of a computer program Description automatically generated" />
 
 Fill out the form naming the account to fit in with the schools’ naming
 conventions. Click “Next” when done.
 
-<img src="media/media/image3.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image3.png"
 style="width:3.63386in;height:3.14961in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Set a complex password and tick the “Password never expires” box, then
 click “Next”
 
-<img src="media/media/image4.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image4.png"
 style="width:3.61811in;height:3.14961in"
 alt="A screenshot of a computer Description automatically generated" />
 
 On the next screen, click “Finish”
 
-<img src="media/media/image5.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image5.png"
 style="width:3.63386in;height:3.14961in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -156,7 +156,7 @@ When the screen loads you should the “Attribute Editor” tab, if not go
 back and make sure you enabled “Advanced Features” under the view menu.
 Select the “Attribute Editor” tab.
 
-<img src="media/media/image6.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image6.png"
 style="width:3.50787in;height:4.72441in" />
 
 In the “Attribute Editor" tab scroll down and find the entry
@@ -165,7 +165,7 @@ something like this: “*CN=svc
 netsweeper,OU=Netsweeper,DC=domain,DC=local”* make a note of this value
 Netsweeper requires this for the LDAP Sync.
 
-<img src="media/media/image7.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image7.png"
 style="width:4.36519in;height:5.77164in"
 alt="A screenshot of a computer program Description automatically generated" />
 
@@ -176,7 +176,7 @@ store Active Directory groups or create a new location.
 
 Right click in the white space on the right and select “New” -\> “Group”
 
-<img src="media/media/image8.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image8.png"
 style="width:3.29134in;height:2.3622in"
 alt="A screenshot of a computer program Description automatically generated" />
 
@@ -185,7 +185,7 @@ The Group name should be set here with the prefix **nsw\_**
 So in the example below we have setup the filtering group for staff with
 the name **nsw_staff**
 
-<img src="media/media/image9.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image9.png"
 style="width:4.56314in;height:3.93805in"
 alt="A screenshot of a group Description automatically generated" />
 
@@ -202,60 +202,60 @@ Netsweeper this can be downloaded from:
 
 ### Deploying SSL via Group Policy
 
-<img src="media/media/image10.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image10.png"
 style="width:4.13599in;height:1.8961in"
 alt="A screenshot of a computer login Description automatically generated" />
 
-<img src="media/media/image11.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image11.png"
 style="width:3.53174in;height:4.18808in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image12.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image12.png"
 style="width:6.26806in;height:4.44792in" />
 
-<img src="media/media/image13.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image13.png"
 style="width:5.00394in;height:3.93701in"
 alt="A screenshot of a certificate Description automatically generated" />
 
-<img src="media/media/image14.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image14.png"
 style="width:4.06693in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image15.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image15.png"
 style="width:5.5315in;height:3.93701in" />
 
-<img src="media/media/image16.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image16.png"
 style="width:4.11024in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image17.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image17.png"
 style="width:4.12598in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image18.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image18.png"
 style="width:4.09449in;height:3.93701in"
 alt="A screenshot of a certificate Description automatically generated" />
 
 ### Deploying SSL manually
 
-<img src="media/media/image19.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image19.png"
 style="width:3.77953in;height:2.75591in"
 alt="A screenshot of a computer error Description automatically generated" />
 
-<img src="media/media/image20.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image20.png"
 style="width:3.07087in;height:3.93701in" />
 
-<img src="media/media/image21.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image21.png"
 style="width:4.05906in;height:3.93701in" />
 
-<img src="media/media/image22.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image22.png"
 style="width:4.0748in;height:3.93701in" />
 
-<img src="media/media/image23.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image23.png"
 style="width:4.03543in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image24.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image24.png"
 style="width:4.04331in;height:3.93701in"
 alt="A screenshot of a certificate Description automatically generated" />
 
@@ -269,31 +269,31 @@ system.
 In group policy management create a new group policy, setting the name
 to fit in with the schools group policy naming conventions.
 
-<img src="media/media/image25.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image25.png"
 style="width:6.26806in;height:4.03264in" />
 
 In this example we call the group policy “Software Deployment”
 
-<img src="media/media/image26.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image26.png"
 style="width:4.0839in;height:1.91693in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Once created location the group policy and right click on this and
 select “Edit”
 
-<img src="media/media/image27.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image27.png"
 style="width:4.02139in;height:3.9693in" />
 
 Once this opens browse to “Computer Configuration” -\> “Policies” -\>
 “Software Settings” -\> “Software installation”
 
-<img src="media/media/image28.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image28.png"
 style="width:6.26806in;height:2.33958in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Right click on the white space and select “New” -\> “Package”
 
-<img src="media/media/image29.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image29.png"
 style="width:3.39631in;height:2.5316in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -303,22 +303,22 @@ In the below example we browse to the location
 named “Netsweeper Workstation Agent - 4.40.54.54-windows.msi” and click
 “Open”
 
-<img src="media/media/image30.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image30.png"
 style="width:6.26806in;height:4.44306in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image31.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image31.png"
 style="width:3.62551in;height:2.54202in"
 alt="A screenshot of a software Description automatically generated" />
 
-<img src="media/media/image32.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image32.png"
 style="width:4.13542in;height:4.6875in" />
 
-<img src="media/media/image33.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image33.png"
 style="width:6.26806in;height:4.38889in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image34.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image34.png"
 style="width:4.15683in;height:4.71941in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -343,31 +343,31 @@ should be deployed when ready to “Go Live”
 In group policy management create a new group policy, setting the name
 to fit in with the schools group policy naming conventions.
 
-<img src="media/media/image25.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image25.png"
 style="width:6.26806in;height:4.03264in" />
 
 In this example we call the group policy “Software Deployment”
 
-<img src="media/media/image26.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image26.png"
 style="width:4.0839in;height:1.91693in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Once created location the group policy and right click on this and
 select “Edit”
 
-<img src="media/media/image27.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image27.png"
 style="width:4.02139in;height:3.9693in" />
 
 Once this opens browse to “Computer Configuration” -\> “Policies” -\>
 “Software Settings” -\> “Software installation”
 
-<img src="media/media/image28.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image28.png"
 style="width:6.26806in;height:2.33958in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Right click on the white space and select “New” -\> “Package”
 
-<img src="media/media/image29.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image29.png"
 style="width:3.39631in;height:2.5316in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -376,31 +376,31 @@ In the below example we browse to the location
 [\\DC01\Software](file:///\\DC01\Software) and select the MSI package
 named “nMonitor Client – 11.60.54.1 win64.msi” and click “Open”
 
-<img src="media/media/image35.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image35.png"
 style="width:6.26806in;height:4.67361in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Once this has been selected, and clicked “Open” the next screen we need
 to change the default option from “Assigned” to “**Advanced**”
 
-<img src="media/media/image31.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image31.png"
 style="width:3.62551in;height:2.54202in"
 alt="A screenshot of a software Description automatically generated" />
 
 When the option has been set to “Advanced” click Ok. Then select the tab
 “Modifications” on the screen that loads.
 
-<img src="media/media/image36.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image36.png"
 style="width:4.07292in;height:4.67708in" />
 
 On the “Modifications” screen click “Add” and you should see the MST
 file, assuming you have stored this in the same location as the MSI
 installation file.
 
-<img src="media/media/image37.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image37.png"
 style="width:4.13542in;height:4.75in" />
 
-<img src="media/media/image38.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image38.png"
 style="width:5.26772in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -408,7 +408,7 @@ Once the MST is selected, click Ok.
 
 On the next screen, click OK again and this is now configured.
 
-<img src="media/media/image39.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image39.png"
 style="width:3.43701in;height:3.93701in"
 alt="A screenshot of a computer program Description automatically generated" />
 
@@ -425,13 +425,13 @@ TRANSFORMS=… part to match the MST for the school):
 msiexec /i "nMonitor Client - 11.60.54.1 win64.msi" /qn
 TRANSFORMS="123-4567 nMonitor transform filemst.mst"
 
-<img src="media/media/image40.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image40.png"
 style="width:6.26806in;height:1.71111in"
 alt="A computer screen with text on it Description automatically generated" />
 
 Once this is installed you will see the below icon in the system tray
 
-<img src="media/media/image41.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image41.png"
 style="width:0.40631in;height:0.30213in" />
 
 # Apple Configuration
@@ -479,30 +479,30 @@ Login to: <https://intune.microsoft.com>
 
 Then go to “Apps” -\> “iOS/iPadOS”
 
-<img src="media/media/image42.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image42.png"
 style="width:3.40157in;height:3.93701in" />
 
 Then click “+ Add” and then on the new blade select the drop down and
 “iOS store app” once selected click “Select”
 
-<img src="media/media/image43.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image43.png"
 style="width:6.26806in;height:2.56111in" />
 
 On this next screen select “Search the App Store”
 
-<img src="media/media/image44.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image44.png"
 style="width:3.9445in;height:1.86955in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Search for “Netsweeper” this returns the fewest results
 
-<img src="media/media/image45.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image45.png"
 style="width:6.26806in;height:1.60208in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Once selected you will the following screen
 
-<img src="media/media/image46.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image46.png"
 style="width:3.05906in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -516,7 +516,7 @@ Configuration Policies”.
 Still under “Apps” click the “App configuration policies" then click the
 “+ Add” and select "Managed Devices.
 
-<img src="media/media/image47.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image47.png"
 style="width:5.38976in;height:3.93701in" />
 
 On this next page we need to complete the following:
@@ -529,7 +529,7 @@ Platform: iOS/iPadOS
 Targeted app: click “Select app” and find the “Netsweeper Client Filter”
 in the list
 
-<img src="media/media/image48.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image48.png"
 style="width:6.26806in;height:3.80208in" />
 
 The next screen we need to import the plist settings, for “Configuration
@@ -537,7 +537,7 @@ settings format” I select “Enter XML data”, now in the box at the bottom
 we need to enter the XML from the plist, inTune only accepts the XML
 between the tags \<dict\> and \</dict\> as below:
 
-<img src="media/media/image49.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image49.png"
 style="width:4.57087in;height:3.93701in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -648,7 +648,7 @@ change from site to site.
 Create a static route for 0.0.0.0/0 with the interface set to the
 “toNetsweeper” interface.
 
-<img src="media/media/image50.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image50.png"
 style="width:5.18822in;height:2.417in" />
 
 ## Policy Route
@@ -747,7 +747,7 @@ end
 Here is the GUI setup, this shows TCP 443 for the others change the
 Protocol and Destination Ports
 
-<img src="media/media/image51.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image51.png"
 style="width:2.59016in;height:4.21928in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -761,7 +761,7 @@ disabled.
 My preference for this rule would be to split this out per VLAN so
 egress traffic can be monitored per VLAN
 
-<img src="media/media/image52.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image52.png"
 style="width:3.76423in;height:4.06869in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -792,7 +792,7 @@ to configure here.
 In Policies -\> groups if the groups haven’t been created or we need
 additional groups and this is a basic school setup then click the “+”
 
-<img src="media/media/image53.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image53.png"
 style="width:5.29921in;height:3.14961in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -800,13 +800,13 @@ On the group creation screen, we need to enter the group name, notice
 here we are appending the group name with the DFE code. We put the
 school name in the description to aid searching.
 
-<img src="media/media/image54.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image54.png"
 style="width:6.26806in;height:1.60417in"
 alt="A screenshot of a computer Description automatically generated" />
 
 Once you have pressed submit the following screen will load.
 
-<img src="media/media/image55.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image55.png"
 style="width:6.26806in;height:2.35347in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -830,7 +830,7 @@ IP Address or Range – This should be the Network Address e.g. 10.1.2.0
 Subnet Mask: this should be the subnet mask for the network e.g.
 255.255.255.0
 
-<img src="media/media/image56.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image56.png"
 style="width:6.26806in;height:4.07569in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -842,7 +842,7 @@ other Policy Groups
 
 To Create a list click the “+”
 
-<img src="media/media/image57.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image57.png"
 style="width:6.26806in;height:3.92917in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -862,7 +862,7 @@ Though usually we would tick “allow”, “deny” etc.
 The “Add Sysop” should be used to add any other people to view or manage
 the list.
 
-<img src="media/media/image58.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image58.png"
 style="width:6.26806in;height:3.13403in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -893,7 +893,7 @@ this would be any of the “Customer” prefixed group.
 
 Change password on login – tick this box
 
-<img src="media/media/image59.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image59.png"
 style="width:6.26806in;height:4.86667in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -928,7 +928,7 @@ Append to Group – should be the schools DFE Code e.g. 123-4567
 
 Client Default Groups – should be pupil group e.g. nsw_pupil@123-4567
 
-<img src="media/media/image60.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image60.png"
 style="width:6.26806in;height:4.14514in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -938,7 +938,7 @@ Client Filters are used for the onGuard monitoring, setting these up as
 per the below:
 
 1.  Click on the “+” at the top of the page  
-    <img src="media/media/image61.png"
+    <img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image61.png"
     style="width:3.81303in;height:2.09404in"
     alt="A screenshot of a computer Description automatically generated" />
 
@@ -986,7 +986,7 @@ this (we have set this option on all current deployments)
 If the Client filter at the bottom of the setting you will see “nUpdate
 Config”
 
-<img src="media/media/image62.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image62.png"
 style="width:6.26806in;height:0.24931in" />
 
 The current update config to upgrade to latest GA version (v12.50.55.55)
@@ -1007,7 +1007,7 @@ something like Radius is used on-site for BYOD authentication
 To add a Directory Sync go to “Tools” -\> “Directory Sync” and client
 the “+”
 
-<img src="media/media/image63.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image63.png"
 style="width:2.62083in;height:2.88125in" />
 
 On the next screen complete the “Search Base Name” usually we use the
@@ -1025,7 +1025,7 @@ these are both to be the school DFE Code, “Clone from Template” can be
 set to a template usually we opt for “Wavenet Template”. The “Managers”
 only needs completing when a 3<sup>rd</sup> party will be managing.
 
-<img src="media/media/image64.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image64.png"
 style="width:6.26806in;height:4.28681in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1034,9 +1034,9 @@ the server this will mostly be the external IP of the customer with a
 port forward, but in some cases this will be the internal address
 depending how we present to Netsweeper, once the IP is entered you can
 click “Test Connection” and test the link  
-<img src="media/media/image65.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image65.png"
 style="width:2.23515in;height:1.37187in"
-alt="A screenshot of a computer Description automatically generated" /><img src="media/media/image66.png"
+alt="A screenshot of a computer Description automatically generated" /><img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image66.png"
 style="width:1.91175in;height:1.39967in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1046,7 +1046,7 @@ groups we created in Active Directory.
 To Force a Sync with Active Directory click “Sync Options” at the top
 right and then click “Run a Complete SYNC”
 
-<img src="media/media/image67.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image67.png"
 style="width:6.26806in;height:1.79653in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1055,7 +1055,7 @@ alt="A screenshot of a computer Description automatically generated" />
 The Category Lookup can be used to identify which categories a site
 belongs to
 
-<img src="media/media/image68.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image68.png"
 style="width:6.26806in;height:2.45625in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1068,18 +1068,18 @@ top half and then “URL” or “Destination IP Address" in the second half.
 
 The “Show all Steps” should also be selected to show all the steps taken
 
-<img src="media/media/image69.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image69.png"
 style="width:6.26806in;height:3.55208in"
 alt="A screenshot of a computer Description automatically generated" />
 
 This is an example of a completed trace request showing all the steps
 for the site 888.com
 
-<img src="media/media/image70.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image70.png"
 style="width:6.26806in;height:3.20972in"
 alt="A screenshot of a computer Description automatically generated" />
 
-<img src="media/media/image71.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image71.png"
 style="width:6.26806in;height:4.20278in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1097,7 +1097,7 @@ user’s activity.
 Scheduled reports run according to the schedule and the interval can be
 as the screenshot:
 
-<img src="media/media/image72.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image72.png"
 style="width:1.3231in;height:2.36491in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1111,12 +1111,12 @@ For new customers the report “Template - Daily Safeguarding report
 Once named the click “Add Filter” and then usually we would apply this
 to policy groups
 
-<img src="media/media/image73.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image73.png"
 style="width:6.26042in;height:2.90625in" />
 
 Then the “Delivery Options” should be setup
 
-<img src="media/media/image74.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image74.png"
 style="width:6.26806in;height:2.23264in"
 alt="A screenshot of a computer Description automatically generated" />
 
@@ -1213,9 +1213,9 @@ onwards can be completed by Wavenet site engineer):
 The setup flow for Netsweeper from start to finish should look like
 this:
 
-![](media/media/image75.emf)
+![](https://github.com/adambird79/netsweeper/blob/main/media/media/image75.emf)
 
-![](media/media/image76.emf)
+![](https://github.com/adambird79/netsweeper/blob/main/media/media/image76.emf)
 
 # Support
 
