@@ -3,3 +3,5 @@
   *  ### [Policies](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper#policies)
 
 * ## [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows)
+
+* ## [Firewall](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls)
