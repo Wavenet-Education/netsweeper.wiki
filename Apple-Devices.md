@@ -15,23 +15,23 @@ adding time to the project.
 
 ``` xml
 
-\<?xml version="1.0" encoding="UTF-8"?\>
+<?xml version="1.0" encoding="UTF-8"?\>
 
-\<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
 "http://www.apple.com/DTDs/PropertyList-1.0.dtd"\>
 
-\<plist version="1.0"\>
+<plist version="1.0"\>
 
-\<dict\>
+<dict\>
 
-    \<key\>configedit\</key\>
+    <key\>configedit\</key\>
 
-    \<string\>-p filter.wavenetcloud.netsweeper.com:3431 -y
+    <string\>-p filter.wavenetcloud.netsweeper.com:3431 -y
 josephs_spirit -f 958209 -n %Name% -d 343-2006 -g nsw_pupil\</string\>
 
-\</dict\>
+</dict\>
 
-\</plist\>
+</plist\>
 
 ```
 
