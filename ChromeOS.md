@@ -6,7 +6,7 @@ The Chrome extension that is required by the onGuard (Client Filter) is
 “kdbgbpcphmnekmkhbcfmbdahceffhddn”
 
 The below JSON should be amended and applied.
-``` json
+``` xml
 {
 
     "policyserver":
