@@ -12,6 +12,8 @@ We need to advise Netsweeper which type of tunnel we are using when
 onboarding the customer, though this can be changed later, changing an
 active tunnel will mean disrupting the filterring.
 
+# FortiGate
+
 The below is for specifically for FortiGate firewalls but the theory can
 be applied to other brands, Meraki firewalls have been shown to not work
 
