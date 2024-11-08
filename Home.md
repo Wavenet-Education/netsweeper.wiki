@@ -5,3 +5,5 @@
 * ## [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows)
 
 * ## [Firewall](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls)
+
+* ## [ChromeOS](https://github.com/Wavenet-Education/netsweeper/wiki/ChromeOS)
