@@ -13,6 +13,8 @@ Where a MDM is not in-place we can only install the SSL certificate and
 enable filtering on the devices, note this would be a manual process
 adding time to the project.
 
+``` xml
+
 \<?xml version="1.0" encoding="UTF-8"?\>
 
 \<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
@@ -30,6 +32,8 @@ josephs_spirit -f 958209 -n %Name% -d 343-2006 -g nsw_pupil\</string\>
 \</dict\>
 
 \</plist\>
+
+```
 
 Where we have used %Name% this is a variable defined by the MDM, and
 will vary between different MDM solutions.
