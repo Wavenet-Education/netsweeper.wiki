@@ -82,7 +82,7 @@ set start-port 443
 
 set end-port 443
 
-set gateway <span class="mark">172.16.0.74</span>
+set gateway 172.16.0.74
 
 set output-device "toNetsweeper"
 
@@ -102,7 +102,7 @@ set start-port 443
 
 set end-port 443
 
-set gateway <span class="mark">172.16.0.74</span>
+set gateway 172.16.0.74
 
 set output-device "toNetsweeper"
 
@@ -122,7 +122,7 @@ set start-port 80
 
 set end-port 80
 
-set gateway <span class="mark">172.16.0.74</span>
+set gateway 172.16.0.74
 
 set output-device "toNetsweeper"
 
@@ -142,7 +142,7 @@ set start-port 3431
 
 set end-port 3432
 
-set gateway <span class="mark">123.123.123.123</span>
+set gateway 123.123.123.123
 
 set output-device "wan"
 
