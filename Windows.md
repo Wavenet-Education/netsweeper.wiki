@@ -337,6 +337,12 @@ To create the Netsweeper Windows agents you need to be able to edit the MSI file
 
 Download the latest **GA** version from: [Netsweeper Helpdesk](https://helpdesk.netsweeper.com/docs/8_2_Docs/8_2_Netsweeper_Docs/Content/Release_Notes/WAGENT_Release_Notes/Contents__Wagent_Release_Notes.htm)
 
+Open Microsoft ORCA and open the WAGent.MSI, then go to "Transform" -> "New Transform"
+
+![ORCA_WAgent](https://github.com/adambird79/netsweeper/blob/main/media/media/orca_WAGENT_blank.jpg)
+
+On the left select "Property" and we need to update the NS_WAGENT_ARGS line
+
 ![ORCA WAgent](https://github.com/adambird79/netsweeper/blob/main/media/media/orca_WAGENT.jpg)
 
 ## nMonitor
