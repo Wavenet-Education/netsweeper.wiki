@@ -66,6 +66,8 @@ TCP/UDP 80
 This can be either completed via the CLI or GUI, the code is below
 (required changes are highlighted):
 
+``` bash
+
 edit 0
 
 set input-device "lan"
@@ -147,6 +149,8 @@ set output-device "wan"
 next
 
 end
+
+```
 
 Here is the GUI setup, this shows TCP 443 for the others change the
 Protocol and Destination Ports
