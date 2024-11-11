@@ -326,3 +326,13 @@ Once this is installed you will see the below icon in the system tray
 
 <img src="https://github.com/adambird79/netsweeper/blob/main/media/media/image41.png"
 style="width:0.40631in;height:0.30213in" />
+
+# Create Netsweeper Windows Agents
+
+To create the Netsweeper Windows agents you need to be able to edit the MSI files, to do this you will need to install ORCA, below is the Microsoft link on how to do this:
+
+[Installing ORCA](https://learn.microsoft.com/en-us/windows/win32/msi/orca-exe)
+
+## WAgent
+
+## nMonitor
