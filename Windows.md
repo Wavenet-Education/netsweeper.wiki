@@ -338,3 +338,5 @@ To create the Netsweeper Windows agents you need to be able to edit the MSI file
 Download the latest **GA** version from: [Netsweeper Helpdesk](https://helpdesk.netsweeper.com/docs/8_2_Docs/8_2_Netsweeper_Docs/Content/Release_Notes/WAGENT_Release_Notes/Contents__Wagent_Release_Notes.htm)
 
 ## nMonitor
+
+Download the latest **GA** version from: [Netsweeper Helpdesk](https://helpdesk.netsweeper.com/docs/8_2_Docs/8_2_Netsweeper_Docs/Content/Client_Filter/Client_Filter_Release_Notes/12_Client_Filter_Releases_and_Downloads/Contents_Client_Filter_12_Releases_and_Downloads.htm)
