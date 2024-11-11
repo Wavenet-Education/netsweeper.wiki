@@ -1,5 +1,6 @@
 * ## [Netsweeper](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper)
 * ## [Netsweeper onGuard](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper#onguard)
+* ## [Netsweeper onGuard config Generator](https://wavenet-education.github.io/netsweeper_tools/)
 * ## [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows)
 * ## [Firewall](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls)
 * ## [ChromeOS](https://github.com/Wavenet-Education/netsweeper/wiki/ChromeOS)
