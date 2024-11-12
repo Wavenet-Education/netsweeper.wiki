@@ -375,17 +375,15 @@ onwards can be completed by Wavenet site engineer):
 4.  Complete order form – specify on form type of VPN required (GRE /
     IPSEC)
 
-    1.  FortiGate – GRE is preferred
+    1.  FortiGate – GRE is preferred - [FortiGate Setup](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls#fortigate)
 
-5.  Send to Nick Levey at Netsweeper –
-
-    1.  Officially I think this is 10 days
+5.  Send to the Netsweeper account manager –
 
 6.  Complete network documentation / send onto customer to complete
 
 7.  Wavenet can prep – day2
 
-    1.  WAGent and nMonitor MSI / MST files
+    1.  WAGent and nMonitor MSI / MST files - [Agent Config](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#create-netsweeper-windows-agents)
 
     2.  Webadmin configuration
 
