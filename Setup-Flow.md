@@ -1,5 +1,3 @@
-# Setup Flow
-
 The Steps to complete a Netsweeper installation are as follows (Steps 8
 onwards can be completed by Wavenet site engineer):
 
