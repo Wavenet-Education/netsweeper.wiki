@@ -387,21 +387,21 @@ onwards can be completed by Wavenet site engineer):
 
     2.  Webadmin configuration
 
-        1.  Groups
+        1.  [Groups](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper#groups)
 
-        2.  Policies
+        2.  [Policies](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper#policies-1)
 
-        3.  Client Networks
+        3.  [Client Networks](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper#clients)
 
-        4.  Agent configurations
+        4.  [Agent configurations](https://github.com/Wavenet-Education/netsweeper/wiki/Netsweeper#agent)
 
 8.  Windows / MDM deployments
 
     1.  SSL pushed (All devices)
 
-    2.  Windows WAGent pushed
+    2.  [Windows WAGent pushed](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#deploying-wagent)
 
-    3.  Active Directory Groups
+    3.  [Active Directory Groups](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#create-filtering-groups)
 
     <!-- -->
 
