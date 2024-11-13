@@ -353,7 +353,26 @@ groups / Networks you have permissions for.
 
 # onGuard
 
-to complete
+onGuard works on layer 7 of the OSI, so is application level filtering, keep this in mind when fault finding. 
+
+## Settings
+
+The Settings page shows all the settings imported via the MST file, and can also be used to build and export the settings, the top section sets the:
+Network Settings:
+* Policy Server - filter.wavenetcloud.netsweeper.com:3431
+* Company/Brand
+Filtering Flags
+* Fail Closed - ticked
+* Enable HTTPS Filtering - ticked
+* AV/VPN Compatability Mode - ticked
+Other options are usually unticked
+![onGuard Settings](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard1.jpg)
+
+## Filtering Exceptions
+
+## Request Logs
+
+## Diagnostics
 
 # Support
 
