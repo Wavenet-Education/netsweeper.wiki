@@ -357,6 +357,10 @@ When accessing the onGuard portal this is done via the same URL as the Netsweepe
 
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard3.jpg)
 
+Once logged in to the portal your screen will see the below dashboard
+
+![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard4.jpg)
+
 # onGuard - nMonitor
 
 onGuard works on layer 7 of the OSI, so is application level filtering, keep this in mind when fault finding. 
