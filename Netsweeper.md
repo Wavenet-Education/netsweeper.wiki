@@ -353,6 +353,8 @@ groups / Networks you have permissions for.
 
 # onGuard - Portal
 
+When accessing the onGuard portal this is done via the same URL as the Netsweeper webadmin, if the user has access the will see this under "Tools" -> "onGuard"
+
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard3.jpg)
 
 # onGuard - nMonitor
