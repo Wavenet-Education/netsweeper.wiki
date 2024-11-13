@@ -351,7 +351,11 @@ This is possibly the best troubleshooting feature we have access to
 where the traffic can be monitored, you will only see the logs for the
 groups / Networks you have permissions for.
 
-# onGuard
+# onGuard - Portal
+
+![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard3.jpg)
+
+# onGuard - nMonitor
 
 onGuard works on layer 7 of the OSI, so is application level filtering, keep this in mind when fault finding. 
 
