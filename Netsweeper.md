@@ -366,6 +366,17 @@ Filtering Flags
 * Enable HTTPS Filtering - ticked
 * AV/VPN Compatability Mode - ticked
 Other options are usually unticked
+
+Under the Domain/User/Group Settings these can be changed as per the requirements of the deployment, making any changes here will change the "Flags" value above. 
+
+the "Command Preview" builds part of the configuration used in the MST file. 
+
+"Export Registry" exports the registry keys for the configuration, applying via the registry will take override any settings made via the Netsweeper portal.
+
+"Export PLIST" exports the OSX configuration
+
+"Save" any changes need to be saved. If you have used the registry method for configuration these settings will be lost as the registry settings will re-apply.
+
 ![onGuard Settings](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard1.jpg)
 
 ## Filtering Exceptions
