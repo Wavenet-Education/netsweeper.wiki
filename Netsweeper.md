@@ -385,6 +385,97 @@ the "Command Preview" builds part of the configuration used in the MST file.
 
 ## Diagnostics
 
+The Diagnostics tab is sometimes needed by Netsweeper support this will run some tests that the support team require
+
+``` txt
+
+
+Running diagnostics...
+
+PROFILES:
+	----
+	User: System
+	System: Yes
+	Info: masterAccount=-,clientName=-,dugClientName=-
+	----
+	User: user
+	System: No
+	Info: masterAccount=user@workgroup,clientName=user@workgroup,dugClientName=user@workgroup
+	----
+	User: System/Services - Last Active Desktop User
+	System: No
+	Info: masterAccount=user@workgroup,clientName=user@workgroup,dugClientName=user@workgroup
+
+USER:
+	ERROR: UPN User Name Fail Error Code: -1
+	ERROR UPN Domain Failed: -1
+	SAM Account User: user
+	SAM Account Domain: workgroup
+	Filtered User Name: user@workgroup
+	Filtered Domain Name: workgroup
+	Filtered Group Type: Fixed
+	Filtered Group Name: wavenet-test@workgroup
+	Group Name Cache: wavenet-test
+
+CONFIGURATION:
+	policy server address: filter.wavenetcloud.netsweeper.com:3431
+	policy server port: 3431
+	brand: wavenet
+
+SETTINGS:
+	Flags: 923649
+	Fail Close
+	Appending domain to user name enabled
+
+NETWORK TEST:
+	Network works perfectly
+
+POLICY SERVER TEST:
+	Policy requests sent
+	Policy responses ready
+	Policy server test request response: OK
+	Policy server config request response: OK
+
+WEBADMIN:
+	URL: https://dp1wavenetcloud.netsweeper.com/webadmin/ruslogin/?brand=wavenet
+
+VERSION
+	client filter version: 12.60.55.55
+
+CERT:
+-----BEGIN CERTIFICATE-----
+MIIFajCCA1KgAwIBAgIBATANBgkqhkiG9w0BAQsFADAwMQswCQYDVQQGEwJDQTEh
+MB8GA1UEAwwYcHJveHkud3d3Lm5ldHN3ZWVwZXIuY29tMB4XDTI0MTExMzE0MDg1
+MVoXDTQ0MTEwODE0MDg1MVowMDELMAkGA1UEBhMCQ0ExITAfBgNVBAMMGHByb3h5
+Lnd3dy5uZXRzd2VlcGVyLmNvbTCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoC
+ggIBANWLTd8w2arWDFlxAFQrDOwYPK6/de3Va84k0dXfWuwZmSLMr0vvxPtBra2+
+MPZ/FO3LMeSalfcMupkMV3WZByHR4H7rw7k89qcYm7wBOyo0EcfaCG6Z8pOkYpw5
+Vegz5ux0Z95KN+6drb9TU5Z3QMfoEhI9uJa0nSs+De2O31ArGh929Xt8MtS3b+iu
+ryCmTYuuNEKPwkbWw5jI88eQGD5b6087WbzviJry9ievFAj0zqy9pSH9L/2swRS4
+QmHXxB49C0wMj+tIXSKRaD7EQd3uegdWIhUk12Im5jGI313mlZjnxyb8mxDAgX8l
+wph76RUEIQQbumZC5Yz2qcJXx7z0QrD5dlPf6+LcKFhmRe+K0qM5FypnPAeLpyVx
+hMC7n98iaoyKSza6r2LNHxf7gC1YMxjKb+Vk0ReQumQuUFDrK4usv9mXPw1kyPra
+MkE6Dfgd78og13dJHYjaq3lmDdl9Gs98/CEfTfoJOHNsp3e3hHTBDEIDutHjA/3i
+HACGFkPhGHorpqHACGrwppd2JszLgOvg9t7+NQLGTqFolxqwQceLpL0XQeNO6tdF
+rbFNkN1jNcAS9hJ/mTykGe5kziefBVnWA5/VZMEABOWJVzy3KvbDbO6kv9Xhg5iU
+c7j+Mx7kSwfYPUTv0jsyt2BIFBnYKud+Ou3kFS6V/F9v08mfAgMBAAGjgY4wgYsw
+DwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFKpYH9Nn
+xJR3ufeQA+9YdPhAFHAUMBEGCWCGSAGG+EIBAQQEAwICBDA2BglghkgBhvhCAQ0E
+KRYnTmV0c3dlZXBlciBDbGllbnQgRmlsdGVyIFJvb3QgQXV0aG9yaXR5MA0GCSqG
+SIb3DQEBCwUAA4ICAQBSoRqJv8c0S/gEZxZn6DwjX+Ibx5pCfXNdnr37OKDNpIoW
+03VqgD3mfuOLrmQa508UNYUQr6G+LByFVEvrZdrjTgx9vN4ZmKFYRji5GjlIeudw
+/e9ilXnp9qWEh4SQ262f+ed0UbwP3WqSsDg55MzOSWe44sA6Y6MsuP7en7f3iMIq
+KC+3ro7Zftwy9bW7Us1G/+yUXSP583Da9lCYC/ursjTDN3AUoJI72aLLFBW85FCT
++xkiVqyPblLcgwJJWMgGa4FS4cM0ZiAwvr+e2xwPaAAyuZQilN2p+J5jwubr7HyD
+IFa/vUpcHDaw+VdliY3ojFo2YnoJ6GfC7IdicvVJD7ikhRJLrcI5MZGvYPJy6PT8
+zViBBicm9fxu5nUj3ppH/GTTQ3yghbNucQ0C41gnvy6m0uhDmJ8JiJH4MThiJU3S
+95U3u5qpPD3Trb1/WHLg2pbWmMKPf3A/ueZIccGHeAFKW5xBQP9aiiWOgYgXtZZF
+qvk4LHyuxPPb47rgfxa1WcefNYqeM2cNttVJvs0HkO0zA3YmrFHLrfctnYhb7kCW
+nEoar8njdUSIDcwLtuOWNE70GxnZJhk1U8dLiU+Rins2iJNruDBB58EfImRzdPcB
+R+Cslv8MurkoE3wwvMn4vu2TX9UbnxGfR9VBLF3WLafs7CBVbATmMYK/bTx6Sw==
+-----END CERTIFICATE-----
+
+```
 # Support
 
 Any issues that cannot be resolved by the Wavenet helpdesk should be
