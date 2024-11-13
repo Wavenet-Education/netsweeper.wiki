@@ -383,6 +383,10 @@ the "Command Preview" builds part of the configuration used in the MST file.
 
 ## Request Logs
 
+The "Request Logs" can be used to diagnose application / web requests that aren't working as expected. 
+
+![onGuard request logs](https://github.com/adambird79/netsweeper/raw/main/media/media/onguard2.jpg)
+
 ## Diagnostics
 
 The Diagnostics tab is sometimes needed by Netsweeper support this will run some tests that the support team require
