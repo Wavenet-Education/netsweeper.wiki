@@ -8,7 +8,13 @@ Ideally any Android devices would need to be on a separate VLAN due to not inspe
 
 # Client Filter
 
-To install the client filter on an Android device this would need to enrolled into a MDM solution, otherwise this would provide filtering only
+The Netsweeper Clinet Filter is a browseer replacementm. To install the client filter on an Android device this needs to enrolled into a MDM solution, otherwise this would provide filtering only
+
+## Intune Configuration
+
+** This guide assumes Android devices are already enrolled and a Managed Google Play has been linked **
+
+Ensure the device is enrolled with "Corporate-owned, fully managed user device", if the device is enrolled with Kiosk enrollment we will not be able to return the username. 
 
 # Client Filter **VPN**
 
