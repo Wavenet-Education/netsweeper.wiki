@@ -20,6 +20,13 @@ In "APPS" -> "Android" click teh "+ Add", and select the "App Type" "Managed Goo
 
 ![netsweeper google Play](https://github.com/adambird79/netsweeper/blob/main/media/media/netsweeper-android-cf.jpg)
 
+Once this appears in the App list, select the App and assign the required groups. Once this is done the App should start pushing out to the groups selected. However we now need to create an "App Configuration Policy" to push the settings out to the device
+
+Under "Apps" -> "App configuration policies" click "+ Create" and select "Managed Devices", on this screen you will need to give the configuration policy a name such as "Netsweeper Client Filter Policy", Select the platform this should be "Android Enterprise", the "Profile Type" should match the profile type you need, I select "All Profile Types", once you have completed these you will be able to select the "Targeted app" which should be the "Netsweeper Client Filter" app
+
+![netsweeper google Play](https://github.com/adambird79/netsweeper/blob/main/media/media/netsweeper-android-cfp.jpg)
+
+
 # Client Filter **VPN**
 
 To install the client filter VPN on an Android device you will need to share the Google organisation ID with Wavenet support to request this application is shared to the managed Google Play account.
