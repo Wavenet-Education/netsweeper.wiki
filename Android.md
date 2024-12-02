@@ -10,6 +10,6 @@ Ideally any Android devices would need to be on a separate VLAN due to not inspe
 
 To install the client filter on an Android device this would need to enrolled into a MDM solution, otherwise this would provide filtering only
 
-# Client Filter VPN
+# Client Filter *VPN*
 
 To install the client filter VPN on an Android device you will need to share the Google organisation ID with Wavenet support to request this application is shared to the managed Google Play account.
