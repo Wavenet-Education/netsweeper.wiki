@@ -2,8 +2,7 @@
 
 ## ChromeOS Wagent
 
-The ChromeOS Netsweeper wagent is: 
-"gehcmbonedocjpdjfemeklocmmpedmoj"
+The ChromeOS Netsweeper wagent is: "gehcmbonedocjpdjfemeklocmmpedmoj" [Chrome Wagent Store Page](https://chromewebstore.google.com/detail/netsweeper-workstation-ag/gehcmbonedocjpdjfemeklocmmpedmoj)
 
 The below JSPN should be amended and applied
 
@@ -20,8 +19,7 @@ The below JSPN should be amended and applied
 
 ## ChromeOS Client Filter
 
-The Chrome extension that is required by the onGuard (Client Filter) is
-“kdbgbpcphmnekmkhbcfmbdahceffhddn”
+The Chrome extension that is required by the onGuard (Client Filter) is: “kdbgbpcphmnekmkhbcfmbdahceffhddn” [Chrome Client Filter Store Page](https://chromewebstore.google.com/detail/netsweeper-client-filter/kdbgbpcphmnekmkhbcfmbdahceffhddn)
 
 The below JSON should be amended and applied.
 ``` JSON
