@@ -39,8 +39,7 @@ The below JSON should be amended and applied.
 
     {
 
-        "Value": "-y netsweeeper_brand -f 923649 -g nsw_pupil -d 123-4567
--t 987"
+        "Value": "-y netsweeeper_brand -f 923649 -g nsw_pupil -d 123-4567 -t 987"
 
     },
 
