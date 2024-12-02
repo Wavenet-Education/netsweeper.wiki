@@ -12,7 +12,7 @@ The Netsweeper Clinet Filter is a browseer replacementm. To install the client f
 
 ## Intune Configuration
 
-** This guide assumes Android devices are already enrolled and a Managed Google Play has been linked **
+*This guide assumes Android devices are already enrolled and a Managed Google Play has been linked*
 
 Ensure the device is enrolled with "Corporate-owned, fully managed user device", if the device is enrolled with Kiosk enrollment we will not be able to return the username. 
 
