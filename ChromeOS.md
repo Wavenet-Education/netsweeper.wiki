@@ -1,6 +1,24 @@
 # Google Configuration
 
-## ChromeOS
+## ChromeOS Wagent
+
+The ChromeOS Netsweeper wagent is: 
+"gehcmbonedocjpdjfemeklocmmpedmoj"
+
+The below JSPN should be amended and applied
+
+``` JSON
+{
+  "NS_WAGENT_ARGS": {
+    "Value": "-w wavenetcloud.netsweeper.com -d nsagent-login.netsweeper.com -g {LOGIN_GUID} -L {LOGOUT_GUID} -i -l -v"
+  },
+  "NS_WAGENT_SOFTWARENAME": {
+    "Value": "Netsweeper Workstation Agent"
+  }
+}
+```
+
+## ChromeOS Client Filter
 
 The Chrome extension that is required by the onGuard (Client Filter) is
 “kdbgbpcphmnekmkhbcfmbdahceffhddn”
