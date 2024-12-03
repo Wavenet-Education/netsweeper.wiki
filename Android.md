@@ -30,7 +30,11 @@ On the next page under "Configuration Settings" select "Use configuration design
 
 ![netsweeper google Play](https://github.com/adambird79/netsweeper/blob/main/media/media/netsweeper-android-cfp1.jpg)
 
-The ConfigEdit value should be a "string" with the configuration value ```bash -p filter.wavenetcloud.netsweeper.com:3431 -y {Brand} -f 958209 -d {DFE-Code} -g nsw_pupil -n {{username}} ``` the {{username}} is a Intune variable which returns the username
+The ConfigEdit value should be a "string" with the configuration value 
+```bash 
+-p filter.wavenetcloud.netsweeper.com:3431 -y {Brand} -f 958209 -d {DFE-Code} -g nsw_pupil -n {{username}} 
+``` 
+the {{username}} is a Intune variable which returns the username
 
 # Client Filter **VPN**
 
