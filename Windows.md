@@ -9,7 +9,7 @@ Administrator”
 First check the “Advanced Features” is enabled under the View menu in
 Active Directory.
 
-<img src="https://github.com/adambird79/netsweeper/blob/main/https://github.com/adambird79/netsweeper/blob/main/media/media/image1.png"
+<img src="https://github.com/adambird79/netsweeper/blob/main/https://github.com/adambird79/netsweeper/blob/main/media/media/aad-advanced.jpg"
 style="width:4.6569in;height:2.75038in"
 alt="A screenshot of a computer Description automatically generated" />
 
