@@ -354,7 +354,7 @@ groups / Networks you have permissions for.
 # SSL
 
 The SSL Certifcate should be downloaded from:
-![SSLCert](https://github.com/adambird79/netsweeper/blob/main/media/media/SSL-Cert.jpg)
+![SSLCert](https://github.com/adambird79/netsweeper/blob/main/media/media/SSL-cert.jpg)
 
 # onGuard - Portal
 
