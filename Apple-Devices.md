@@ -13,6 +13,8 @@ Where a MDM is not in-place we can only install the SSL certificate and
 enable filtering on the devices, note this would be a manual process
 adding time to the project.
 
+### Intune example
+
 ``` xml
 
 <?xml version="1.0" encoding="UTF-8"?\>
