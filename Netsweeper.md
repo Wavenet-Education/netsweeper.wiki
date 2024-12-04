@@ -353,7 +353,8 @@ groups / Networks you have permissions for.
 
 # SSL
 
-The SSL Certifcate should be downloaded from:
+The SSL Certifcate should be downloaded from: [SSL Proxy Certificate](https://wavenetcloud.netsweeper.com/webadmin/tools/download_proxy_cert.php)
+
 ![SSLCert](https://github.com/adambird79/netsweeper/blob/main/media/media/SSL-cert.jpg)
 
 # onGuard - Portal
