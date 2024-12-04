@@ -37,8 +37,30 @@ netsweeper_brand -f 958209 -n {{username}} -d 123-4567 -g nsw_pupil\</string\>
 
 ```
 
-Where we have used %Name% this is a variable defined by the MDM, and
-will vary between different MDM solutions.
+### LightspeedMDM example
+
+``` xml
+
+<?xml version="1.0" encoding="UTF-8"?\>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd"\>
+
+<plist version="1.0"\>
+
+<dict\>
+
+    <key\>configedit\</key\>
+
+    <string\>-p filter.wavenetcloud.netsweeper.com:3431 -y
+netsweeper_brand -f 958209 -n %devicename%@123-4567 -d 123-4567 -g nsw_pupil\</string\>
+
+</dict\>
+
+</plist\>
+
+```
+Notice LightspeedMDM requires the DFE code on the "-n" as well as the "-d" options, also note that device names will not show correctly if they have a space in the name.
 
 ## Microsoft Endpoint Manager (IOS)
 
