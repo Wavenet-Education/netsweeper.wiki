@@ -351,6 +351,11 @@ This is possibly the best troubleshooting feature we have access to
 where the traffic can be monitored, you will only see the logs for the
 groups / Networks you have permissions for.
 
+# SSL
+
+The SSL Certifcate should be downloaded from:
+![SSLCert](https://github.com/adambird79/netsweeper/blob/main/media/media/SSLCert.jpg)
+
 # onGuard - Portal
 
 When accessing the onGuard portal this is done via the same URL as the Netsweeper webadmin, if the user has access the will see this under "Tools" -> "onGuard"
