@@ -34,8 +34,14 @@ The ConfigEdit value should be a "string" with the configuration value
 ```bash 
 -p filter.wavenetcloud.netsweeper.com:3431 -y {Brand} -f 958209 -d {DFE-Code} -g nsw_pupil -n {{partialupn}} 
 ``` 
-the {{username}} is a Intune variable which returns the username
+the {{partialupn}} is a Intune variable which returns the username
 
 # Client Filter **VPN**
 
 To install the client filter VPN on an Android device you will need to share the Google organisation ID with Wavenet support to request this application is shared to the managed Google Play account.
+
+# Connecting to the WiFi Network
+
+When connecting to the WiFi network you will get a "Internet may not be available" message, on here click the "Always connect" option
+
+![WiFi message](https://github.com/adambird79/netsweeper/blob/main/media/media/android/android_connect.png)
