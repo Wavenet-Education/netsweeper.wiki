@@ -28,7 +28,9 @@ Once in the event you will see the screenshot, any text detected and the event d
 
 ##  Changing date range
 
-To Change the date range of the onGuard alerts you can select the date range at the top right and change this here to show specific dates or a larger or smaller range, you can also select one of the pre-specified raneges
+To Change the date range of the onGuard alerts you can select the date range at the top right and change this here to show specific dates or a larger or smaller range, you can also select one of the pre-specified raneges.
+
+The "Reset All" button resets the date range to the last 24 hours
 
 ![date change](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_date1.jpg)
 
