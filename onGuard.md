@@ -2,13 +2,17 @@
 
 When accessing the onGuard portal this is done via the same URL as the Netsweeper webadmin, if the user has access the will see this under "Tools" -> "onGuard"
 
-![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard3.jpg)
+![onGuard Portal Login](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard3.jpg)
+
+## onGuard Dashboard
 
 Once logged in to the portal your screen will see the below dashboard
 
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard4.jpg)
 
 The List option allows you to see the alerts for the date set at the top right of the page.
+
+## onGuard List
 
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard5.jpg)
 
@@ -20,7 +24,7 @@ Once in the event you will see the screenshot, any text detected and the event d
 
 ##  Chaning date range
 
-To Change the date range of the onGuard alerts you can 
+To Change the date range of the onGuard alerts you can select the date range at the top right and change this here to show specific dates or a larger or smaller range, you can also select one of the pre-specified raneges
 
 ![date change](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_date1.jpg)
 
