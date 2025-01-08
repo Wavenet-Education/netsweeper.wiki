@@ -18,6 +18,12 @@ Once in the event you will see the screenshot, any text detected and the event d
 
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard6.jpg)
 
+##  Chaning date range
+
+To Change the date range of the onGuard alerts you can 
+
+![date change](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_date1.jpg)
+
 # onGuard - nMonitor
 
 onGuard works on layer 7 of the OSI, so is application level filtering, keep this in mind when fault finding. 
