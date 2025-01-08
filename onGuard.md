@@ -12,7 +12,7 @@ Once logged in to the portal your screen will see the below dashboard
 
 The left-hand panel gives the below menu items (Dashboard, List, Settings, Open Netsweeper)
 
-![Menu](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_menu.jpg)
+![Menu](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_menu1.jpg)
 
 ## onGuard List
 
