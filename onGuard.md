@@ -24,7 +24,7 @@ Once in the event you will see the screenshot, any text detected and the event d
 
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard6.jpg)
 
-##  Chaning date range
+##  Changing date range
 
 To Change the date range of the onGuard alerts you can select the date range at the top right and change this here to show specific dates or a larger or smaller range, you can also select one of the pre-specified raneges
 
