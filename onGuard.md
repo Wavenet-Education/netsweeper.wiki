@@ -10,7 +10,9 @@ Once logged in to the portal your screen will see the below dashboard
 
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard4.jpg)
 
-The List option allows you to see the alerts for the date set at the top right of the page.
+The left-hand panel gives the below menu items (Dashboard, List, Settings, Open Netsweeper)
+
+![Menu](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_menu.jpg)
 
 ## onGuard List
 
