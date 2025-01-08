@@ -1,0 +1,23 @@
+# onGuard - Portal
+
+When accessing the onGuard portal this is done via the same URL as the Netsweeper webadmin, if the user has access the will see this under "Tools" -> "onGuard"
+
+![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard3.jpg)
+
+Once logged in to the portal your screen will see the below dashboard
+
+![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard4.jpg)
+
+The List option allows you to see the alerts for the date set at the top right of the page.
+
+![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard5.jpg)
+
+If you want to export entries these can only be exported one at a time. The status of the event can also be changed here from "Open" to "Dismissed" or "Escalate" you cannot resolve the event without going into it.
+
+Once in the event you will see the screenshot, any text detected and the event details which will contain information such as the date/time and username
+
+![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard6.jpg)
+
+# onGuard - nMonitor
+
+onGuard works on layer 7 of the OSI, so is application level filtering, keep this in mind when fault finding. 
