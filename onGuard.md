@@ -14,6 +14,8 @@ The List option allows you to see the alerts for the date set at the top right o
 
 ## onGuard List
 
+The List option allows you to see the alerts for the date set at the top right of the page.
+
 ![onGuard Portal](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard5.jpg)
 
 If you want to export entries these can only be exported one at a time. The status of the event can also be changed here from "Open" to "Dismissed" or "Escalate" you cannot resolve the event without going into it.
