@@ -34,6 +34,14 @@ The "Reset All" button resets the date range to the last 24 hours
 
 ![date change](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/onguard_date1.jpg)
 
+## Settings
+
+The settting option, under "General" you can enable or disable notification emails, check the boxes to recieve the emails and uncheck to disable the emails. to check the "Monthly Report" you first need to click the "Edit" button and then "Save" once checked
+
+![settigns emails](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/settings_emails.jpg)
+
+![settigns emails monthly](https://github.com/adambird79/netsweeper/blob/main/media/media/onGuard/settings_emails_monthly.jpg)
+
 # onGuard - nMonitor
 
 onGuard works on layer 7 of the OSI, so is application level filtering, keep this in mind when fault finding. 
