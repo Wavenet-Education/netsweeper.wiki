@@ -16,7 +16,7 @@ The Netsweeper Clinet Filter is a browseer replacementm. To install the client f
 
 Ensure the device is enrolled with "Corporate-owned, fully managed user device", if the device is enrolled with Kiosk enrollment we will not be able to return the username. 
 
-In "APPS" -> "Android" click teh "+ Add", and select the "App Type" "Managed Google Play app" in the Google Play screen search for "Netsweeper" and select the "Netsweeper Client Filter" app
+In "APPS" -> "Android" click the "+ Add", and select the "App Type" "Managed Google Play app" in the Google Play screen search for "Netsweeper" and select the "Netsweeper Client Filter" app
 
 ![netsweeper google Play](https://github.com/adambird79/netsweeper/blob/main/media/media/netsweeper-android-cf.jpg)
 
