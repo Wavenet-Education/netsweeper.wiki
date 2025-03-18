@@ -29,7 +29,7 @@ adding time to the project.
     <key\>configedit\</key\>
 
     <string\>-p filter.wavenetcloud.netsweeper.com:3431 -y
-netsweeper_brand -f 958209 -n {{username}} -d 123-4567 -g nsw_pupil@DFE-CODE -a DFE-CODE -A DFE-CODE\</string\>
+netsweeper_brand -f 958209 -n {{username}} -d 123-4567 -g nsw_pupil@DFE-CODE -a DFE-CODE -A DFE-CODE</string\>
 
 </dict\>
 
