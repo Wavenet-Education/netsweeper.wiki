@@ -5,7 +5,9 @@ Netsweeper now offers a DNS service, this service would work best on BYOD networ
 ## DNS Servers
 
 DNS1: 185.222.115.104
+
 DNS2: 185.222.115.105
+
 DNS3: 185.222.115.98
 
 The above servers should be pushed out via DHCP.
