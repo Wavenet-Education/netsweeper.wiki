@@ -16,6 +16,6 @@ The above servers should be pushed out via DHCP.
 
 The client setup is the same as setting up a standard client but the IP should not contain the context e.g. 1.2.3.4 and not 1.2.3.4@dfe-code
 
-### DNS Notes
+## DNS Notes
 
 The DNS service over the VPN or with the onGuard client installed **WILL** double filter so the DNS should be set either the same as the admin/staff policies or less strict.
