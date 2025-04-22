@@ -66,7 +66,7 @@ Notice LightspeedMDM requires the DFE code on the "-n" as well as the "-d" optio
 
 ``` xml
 <dict>
-     <key>configedit</key>
+    <key>configedit</key>
     <string>-p filter.wavenetcloud.netsweeper.com:3431 -y netsweeper_brand -f 958209 -n %DeviceName% -d DFE-CODE -g nsw_pupil -a DFE-CODE -A DFE-CODE</string>
 </dict>
 ```
