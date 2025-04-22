@@ -62,6 +62,17 @@ netsweeper_brand -f 958209 -n %devicename%@123-4567 -d 123-4567 -g nsw_pupil\</s
 ```
 Notice LightspeedMDM requires the DFE code on the "-n" as well as the "-d" options, also note that device names will not show correctly if they have a space in the name.
 
+### Mosyle example
+
+```
+<dict>
+     <key>configedit</key>
+    <string>-p filter.wavenetcloud.netsweeper.com:3431 -y netsweeper_brand -f 958209 -n %DeviceName% -d DFE-CODE -g nsw_pupil -a DFE-CODE -A DFE-CODE</string>
+</dict>
+```
+
+In Mosyle the available variables are shown when you go to create the app configuration, the most useful will be %DeviceName% (make sure no spaces in the name) and %SerialNumber%
+
 ## Microsoft Endpoint Manager (IOS)
 
 To setup Microsoft Endpoint Manager for you will need to have the client
