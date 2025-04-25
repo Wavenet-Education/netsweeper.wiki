@@ -184,7 +184,8 @@ per the below:
         0.0.0.0 rus  
         123.123.123.123 allow
 
-    3.  “nMonitor Config” should be set to the value:  
+    3.  “nMonitor Config” should be set to the value:
+	``` txt  
         --webadmin=https://wavenetcloud.netsweeper.com/webadmin/ --log=0
         --ocr_disabled=0 --ocr_image_compare_disabled=0
         --ocr_matched_category_compare=0 --ocr_disable_words_compare=0
@@ -193,7 +194,7 @@ per the below:
         --keylog_timeout_send=1 --keylog_timeout_clear=30
         --image_quality=50 --image_target_width=0
         --image_target_height=0 --tray_disabled=0 --tray_menu_disabled=0
-
+	```
     4.  “nFilter Exceptions” should be set as “NS Exceptions – Windows”
         and “NS Exceptions – Decrypt List”
 
