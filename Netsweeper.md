@@ -178,7 +178,7 @@ per the below:
 
     1.  “Liger First Time Login Redirect” this should be set to:
 	``` txt
-	RUS No Profile
+		RUS No Profile
 	```
     2.  “Local Network Detection Network” this should be set to (where
         123.123.123.123 is the schools external IP address):
