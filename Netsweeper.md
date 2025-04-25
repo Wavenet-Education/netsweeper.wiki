@@ -176,14 +176,16 @@ per the below:
 3.  Click Submit and then go into Settings, we don’t have much to change
     in here
 
-    1.  “Liger First Time Login Redirect” this should be set to “RUS No
-        Profile”
-
+    1.  “Liger First Time Login Redirect” this should be set to:
+	``` txt
+		RUS No Profile
+	```
     2.  “Local Network Detection Network” this should be set to (where
-        123.123.123.123 is the schools external IP address):  
+        123.123.123.123 is the schools external IP address):
+	``` txt  
         0.0.0.0 rus  
         123.123.123.123 allow
-
+	```
     3.  “nMonitor Config” should be set to the value:
 	``` txt  
         --webadmin=https://wavenetcloud.netsweeper.com/webadmin/ --log=0
