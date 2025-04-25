@@ -342,7 +342,7 @@ Open Microsoft ORCA and open the WAGent.MSI, then go to "Transform" -> "New Tran
 On the left select "Property" and we need to update the NS_WAGENT_ARGS line, with the following
 
 ``` bash
--w wavenetcloud.netsweeper.com -d nsagent-login.netsweeper.com -s nsw -g {LOGON GUID}-L {LOGOUT GUID} -t 600 -i -l -v -F -S
+-w wavenetcloud.netsweeper.com -d nsagent-login.netsweeper.com -s nsw -g {LOGON_GUID}-L {LOGOUT GUID} -t 600 -i -l -v -F -S
 ```
 Change the LOGON and LOGOUT GUIDs with the GUID for the WAgent from the Netsweeper page "Tools" -> "Agent"
 
