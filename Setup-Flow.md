@@ -1,8 +1,7 @@
 The Steps to complete a Netsweeper installation are as follows (Steps 8
 onwards can be completed by Wavenet site engineer):
 
-1.  Check current firewall for compatibility (if not replacing) if not
-    pass back to sales
+1.  Check current firewall for compatibility (if not replacing) if not pass back to sales
 
 2.  Check MDM is in place – if not pass back to sales
 
@@ -18,7 +17,7 @@ onwards can be completed by Wavenet site engineer):
 
     1.  FortiGate – GRE is preferred - [FortiGate Setup](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls#fortigate)
 
-5.  Send to the Netsweeper account manager –
+5.  Send to the Netsweeper account manager
 
 6.  Complete network documentation / send onto customer to complete
 
@@ -38,7 +37,7 @@ onwards can be completed by Wavenet site engineer):
 
 8.  Windows / MDM deployments
 
-    1.  SSL pushed (All devices)
+    1.  SSL pushed (All devices) [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#deploying-ssl-certificate), IOS and Android will depend on the MDM used
 
     2.  [Windows WAGent pushed](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#deploying-wagent)
 
