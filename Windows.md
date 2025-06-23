@@ -352,7 +352,7 @@ Change the LOGON and LOGOUT GUIDs with the GUID for the WAgent from the Netsweep
 
 CONFIGEDIT
 ``` bash
--p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 985345 -i nsw -d {DFE-CODE} -c -s
+-p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 989441 -i nsw -d {DFE-CODE} -c -s -a {DFE-CODE} -A {DFE-CODE}
 ```
 
 NMONITOR_CONFIG
