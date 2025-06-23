@@ -43,11 +43,9 @@ onwards can be completed by Wavenet site engineer):
 
     3.  [Active Directory Groups](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#create-filtering-groups)
 
-    <!-- -->
+    4.  Export of current filter lists
 
-    1.  Export of current filter lists
-
-    2.  Import of current filter lists
+    5.  Import of current filter lists
 
 9.  Build VPN configuration on Firewall when Netsweeper send this over
 
