@@ -49,7 +49,7 @@ onwards can be completed by Wavenet site engineer):
 
 9.  Build VPN configuration on Firewall when Netsweeper send this over
 
-    1.  This is the only part we rely on Netsweeper for
+    1.  This is the only part we rely on Netsweeper for [FortiGate](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls#fortigate)
 
 10. Schedule resource + on-site engineer
 
