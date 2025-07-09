@@ -380,7 +380,7 @@ On the left select "Property" and we need to update the following lines CONFIGED
 
 CONFIGEDIT
 ``` bash
--p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 923649 -i nsw -d {DFE-CODE} -c -s
+-p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 923649 -i nsw -d {DFE-CODE} -a {DFE-CODE} -A {DFE-CODE} -c -s
 ```
 NMONITOR_CONFIG
 ``` bash
