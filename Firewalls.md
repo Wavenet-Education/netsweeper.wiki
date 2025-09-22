@@ -69,87 +69,50 @@ This can be either completed via the CLI or GUI, the code is below
 ``` bash
 
 edit 0
-
 set input-device "lan"
-
 set srcaddr "Lan"
-
 set dstaddr "all"
-
 set protocol 6
-
 set start-port 443
-
 set end-port 443
-
 set gateway 172.16.0.74
-
 set output-device "toNetsweeper"
-
 next
 
 edit 0
-
 set input-device "lan"
-
 set srcaddr "Lan"
-
 set dstaddr "all"
-
 set protocol 17
-
 set start-port 443
-
 set end-port 443
-
 set gateway 172.16.0.74
-
 set output-device "toNetsweeper"
-
 next
 
 edit 0
-
 set input-device "lan"
-
 set srcaddr "Lan"
-
 set dstaddr "all"
-
 set protocol 6
-
 set start-port 80
-
 set end-port 80
-
 set gateway 172.16.0.74
-
 set output-device "toNetsweeper"
-
 next
 
 edit 0
-
 set input-device "lan"
-
 set srcaddr "Lan"
-
 set dstaddr "all"
-
 set protocol 6
-
 set start-port 3431
-
 set end-port 3432
-
 set gateway 123.123.123.123
-
 set output-device "wan"
-
 next
 
 end
-
 ```
 
 Here is the GUI setup, this shows TCP 443 for the others change the
