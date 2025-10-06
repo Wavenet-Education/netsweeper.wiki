@@ -1,5 +1,10 @@
 # Google Configuration
 
+## ChromeOS SSL Certificate
+
+![ChromeOS SSL](https://github.com/adambird79/netsweeper/blob/main/media/media/onguard4.jpg)
+
+
 ## ChromeOS Wagent
 
 The ChromeOS Netsweeper wagent is: **"gehcmbonedocjpdjfemeklocmmpedmoj"** [Chrome Wagent Store Page](https://chromewebstore.google.com/detail/netsweeper-workstation-ag/gehcmbonedocjpdjfemeklocmmpedmoj)
