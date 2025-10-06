@@ -2,7 +2,19 @@
 
 ## ChromeOS SSL Certificate
 
+Login to https://admin.google.com
+
+Go to Devices -> Networks and then find the "Certificates" section and click on this section
+
 ![ChromeOS SSL](https://github.com/adambird79/netsweeper/blob/main/media/media/google_admin/SSL1.jpg)
+
+On this Click the "Add Certificate"
+
+![ChromeOS SSL](https://github.com/adambird79/netsweeper/blob/main/media/media/google_admin/SSL2.jpg)
+
+Give the Certificate a name and click "UPLOAD" and browse to the certificate file to upload this. Make sure "Enabled for Chromebook" is ticked
+
+![ChromeOS SSL](https://github.com/adambird79/netsweeper/blob/main/media/media/google_admin/SSL3.jpg)
 
 
 
