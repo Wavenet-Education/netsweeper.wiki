@@ -2,7 +2,8 @@
 
 ## ChromeOS SSL Certificate
 
-![ChromeOS SSL](https://github.com/adambird79/netsweeper/blob/main/media/google_admin/SSL1.jpg)
+![ChromeOS SSL](https://github.com/adambird79/netsweeper/blob/main/media/media/google_admin/SSL1.jpg)
+
 
 
 ## ChromeOS Wagent
