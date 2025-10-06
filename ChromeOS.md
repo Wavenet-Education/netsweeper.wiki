@@ -22,7 +22,7 @@ Give the Certificate a name and click "UPLOAD" and browse to the certificate fil
 
 The ChromeOS Netsweeper wagent is: **"gehcmbonedocjpdjfemeklocmmpedmoj"** [Chrome Wagent Store Page](https://chromewebstore.google.com/detail/netsweeper-workstation-ag/gehcmbonedocjpdjfemeklocmmpedmoj)
 
-The below JSPN should be amended and applied
+The below JSON should be amended and applied
 
 ``` JSON
 {
