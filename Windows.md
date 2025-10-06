@@ -342,29 +342,13 @@ Open Microsoft ORCA and open the WAGent.MSI, then go to "Transform" -> "New Tran
 On the left select "Property" and we need to update the NS_WAGENT_ARGS line, with the following
 
 ``` bash
--w wavenetcloud.netsweeper.com -d nsagent-login.netsweeper.com -s nsw -g {LOGON_GUID}-L {LOGOUT GUID} -t 600 -i -l -v -F -S
+-w wavenetcloud.netsweeper.com -d nsagent-login.netsweeper.com -s nsw -g {LOGON_GUID} -L {LOGOUT_GUID} -t 600 -i -l -v -F -S
 ```
 Change the LOGON and LOGOUT GUIDs with the GUID for the WAgent from the Netsweeper page "Tools" -> "Agent"
 
 ![WAgent](https://github.com/adambird79/netsweeper/blob/main/media/media/wagent.jpg)
 
 ![ORCA WAgent](https://github.com/adambird79/netsweeper/blob/main/media/media/orca_WAGENT.jpg)
-
-CONFIGEDIT
-``` bash
--p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 989441 -i nsw -d {DFE-CODE} -c -s -a {DFE-CODE} -A {DFE-CODE}
-```
-
-NMONITOR_CONFIG
-``` bash
---webadmin=https://wavenetcloud.netsweeper.com/webadmin/ --log=1 --ocr_disabled=0 --ocr_image_compare_disabled=0 --ocr_matched_category_compare=1 --ocr_disable_words_compare=0 --ocr_disable_input_compare=0 --ocr_timeout_recapture=5 --keylog_disabled=0 --keylog_buffer_size=1024 --keylog_timeout_send=1 --keylog_timeout_clear=30 --image_quality=50 --image_target_width=0 --image_target_height=0 --tray_disabled=0 --tray_menu_disabled=0
-```
-
-NUPDATE_ENABLED
-``` bash
-1
-```
-Once the settings have been set go to "Transforms" -> "Generate Transform" and then save the MST file
 
 ## nMonitor
 
@@ -380,7 +364,7 @@ On the left select "Property" and we need to update the following lines CONFIGED
 
 CONFIGEDIT
 ``` bash
--p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 923649 -i nsw -d {DFE-CODE} -a {DFE-CODE} -A {DFE-CODE} -c -s
+-p filter.wavenetcloud.netsweeper.com:3431 -y {BRAND_NAME} -f 923649 -i nsw -d {DFE-CODE} -c -s
 ```
 NMONITOR_CONFIG
 ``` bash
