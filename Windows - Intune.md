@@ -15,3 +15,16 @@ For the EntraID Sync, we need to create some groups with a "nsw_" or similar uni
 >[!NOTE]
 >To prepare the applications for deployment you will need to download the [Microsoft-Win32-Content-Prep-Tool](https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool)
 
+Prepare the WAgent and nMonitor as you would for [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#create-netsweeper-windows-agents), though I would highly recommend just editing the MSI and not creating the transform for ease
+
+From a powershell or command window browse to the location you extracted the Microsoft-Win32-Content-Prep-Tool e.g.
+
+``` text
+cd C:\Microsoft-Win32-Content-Prep-Tool-1.8.6\
+```
+Once there you can run the command below changing the locations of the "Input Folder", "MSI" and "Output Folder"
+
+``` powershell
+IntuneWinAppUtil.exe -c c:\intune\input -s wagent.msi -o c:\intune\output
+IntuneWinAppUtil.exe -c c:\intune\input -s nmonitor.msi -o c:\intune\output
+```
