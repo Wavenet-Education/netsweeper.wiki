@@ -12,3 +12,6 @@ For the EntraID Sync, we need to create some groups with a "nsw_" or similar uni
 
 # Intune
 
+>[!NOTE]
+>To prepare the applications for deployment you will need to download the [Microsoft-Win32-Content-Prep-Tool](https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool)
+
