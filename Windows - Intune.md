@@ -15,7 +15,9 @@ For the EntraID Sync, we need to create some groups with a "nsw_" or similar uni
 >[!NOTE]
 >To prepare the applications for deployment you will need to download the [Microsoft-Win32-Content-Prep-Tool](https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool)
 
-Prepare the WAgent and nMonitor as you would for [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#create-netsweeper-windows-agents), though I would highly recommend just editing the MSI and not creating the transform for ease
+Prepare the WAgent and nMonitor as you would for [Windows](https://github.com/Wavenet-Education/netsweeper/wiki/Windows#create-netsweeper-windows-agents)
+>[!NOTE]
+>highly recommend just editing the MSI and not creating the transform for ease
 
 From a powershell or command window browse to the location you extracted the Microsoft-Win32-Content-Prep-Tool e.g.
 
