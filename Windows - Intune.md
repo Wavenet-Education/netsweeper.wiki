@@ -8,6 +8,7 @@ Setting up an [EntraID Sync](https://helpdesk.netsweeper.com/docs/8_2_Docs/8_2_N
 ## EntraID Groups
 For the EntraID Sync, we need to create some groups with a "nsw_" or similar unique prefix, the group should be a security group, the "Membership type" can be either "Assigned" or "Dynamic User" 
 
+![EntraID Group](https://github.com/adambird79/netsweeper/blob/main/media/media/entraID/group1.jpg)
 
 # Intune
 
