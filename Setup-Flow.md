@@ -84,10 +84,3 @@ onwards can be completed by Wavenet site engineer):
 17. Arrange onGuard training for school with Netsweeper
 
 18. Project Sign-off
-
-The setup flow for Netsweeper from start to finish should look like
-this:
-
-![](https://github.com/adambird79/netsweeper/blob/main/media/media/image75.emf)
-
-![](https://github.com/adambird79/netsweeper/blob/main/media/media/image76.emf)
