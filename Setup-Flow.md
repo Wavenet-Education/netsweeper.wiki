@@ -1,6 +1,8 @@
 The Steps to complete a Netsweeper installation are as follows (Steps 8
 onwards can be completed by Wavenet site engineer):
 
+# Pre-Sales
+
 1.  Check current firewall for compatibility (if not replacing) if not pass back to sales
 
 2.  Check MDM is in place – if not pass back to sales
@@ -11,6 +13,10 @@ onwards can be completed by Wavenet site engineer):
 
     1.  This will add time to the project, will vary depending on what
         is needed
+
+# Deployment
+
+## Pre-Switchover
 
 4.  Complete order form – specify on form type of VPN required (GRE /
     IPSEC)
@@ -51,25 +57,33 @@ onwards can be completed by Wavenet site engineer):
 
     1.  This is the only part we rely on Netsweeper for [FortiGate](https://github.com/Wavenet-Education/netsweeper/wiki/Firewalls#fortigate)
 
-10. Schedule resource + on-site engineer
+10. If onGuard form returned create the onGuard users
 
-11. Installation of new line / Firewall if needed and test VPN
+11. Schedule resource + on-site engineer
 
-12. Switch school over
+## Switchover
 
-13. Deployed nMonitor to required devices
+12. Installation of new line / Firewall if needed and test VPN
 
-    1.  Not all schools want this on all devices
+13. Switch school over
 
-14. Testing
+14. Test filtering
+    
+    1. Browsing
+    2. Block page
 
-15. School to complete onGuard contact form
+15. Deploy nMonitor to required devices
 
-    1.  Send this to Nick Levey for service activation
+    1.  Not all schools want this on all devices, check the with Head teacher / school IT
 
-16. Arrange onGuard training for school with Netsweeper
+16. Test monitoring
 
-17. Project Sign-off
+    1. Browsing
+    2. keyword, for this you can watch the logs and see if a screenshot is genertated
+
+17. Arrange onGuard training for school with Netsweeper
+
+18. Project Sign-off
 
 The setup flow for Netsweeper from start to finish should look like
 this:

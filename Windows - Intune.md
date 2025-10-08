@@ -30,3 +30,6 @@ Once there you can run the command below changing the locations of the "Input Fo
 IntuneWinAppUtil.exe -c c:\intune\input -s wagent.msi -o c:\intune\output
 IntuneWinAppUtil.exe -c c:\intune\input -s nmonitor.msi -o c:\intune\output
 ```
+
+The above requires the MSI in the folder "C:\Intune\Input" and will create the intunewinapp file in the folder "C:\Intune\Output"
+
